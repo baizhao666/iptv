@@ -13,6 +13,7 @@
 # https://raw.githubusercontent.com/wujiangliu/live-sources/main/dianshijia_10.1.txt
 # https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1
 # https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx.m3u
+# https://raw.githubusercontent.com/sammy0101/hk-iptv-auto/refs/heads/main/hk_live.m3u
 https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/gd/output/result.txt
 https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
@@ -32,9 +33,8 @@ https://raw.githubusercontent.com/baizhao666/baizhao666/main/%E5%8F%B0%E6%B9%BE%
 https://raw.githubusercontent.com/baizhao666/baizhao666/refs/heads/main/myplaylist.m3u
 https://raw.githubusercontent.com/baizhao666/baizhao666/refs/heads/main/jackTV.m3u
 https://raw.githubusercontent.com/baizhao666/baizhao666/refs/heads/main/telegram.m3u
-http://158.101.5.156:30000/mytv.m3u?token=mytv123
 
-# https://raw.githubusercontent.com/sammy0101/hk-iptv-auto/refs/heads/main/hk_live.m3u
+# http://158.101.5.156:30000/mytv.m3u?token=mytv123
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
